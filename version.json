@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "0.1.098",
-    "released":  "2026-11-29T21:52:18Z",
-    "notes":  "Shift+Tab puts the selected nodes under a new parent, ready to name\nPaste a file\u0027s path to make a link to it; click it to open the file",
-    "download_url":  "https://github.com/firefox97/FoxMind-releases/releases/download/v0.1.098/FoxMindInstaller.exe",
-    "sha256":  "03297baf6e0d66206af0621e7eb376bdf38ee5027edee93117e572e864fbf22a",
-    "installer_url":  "https://github.com/firefox97/FoxMind-releases/releases/download/v0.1.098/FoxMindInstaller.exe",
-    "installer_sha256":  "03297baf6e0d66206af0621e7eb376bdf38ee5027edee93117e572e864fbf22a",
-    "fallback_url":  "https://github.com/firefox97/FoxMind-releases/releases/download/v0.1.098/FoxMind.ex_",
-    "fallback_sha256":  "c2d4a4ab9d2d31b3f140e904fc49bc655226ff85cd0d562e5a15152dac234e35"
+    "version":  "0.1.099",
+    "released":  "2026-12-03T18:45:52Z",
+    "notes":  "Pictures: paste or drop them to keep on this computer or upload to Google Drive (it asks); easier Google Drive setup in menu \u003e Pictures…\nLive sync reconnects properly again after the connection drops",
+    "download_url":  "https://github.com/firefox97/FoxMind-releases/releases/download/v0.1.099/FoxMindInstaller.exe",
+    "sha256":  "3c312032c05a20287cadc98e108b375d76bc844695df2c074685de2bc30772ff",
+    "installer_url":  "https://github.com/firefox97/FoxMind-releases/releases/download/v0.1.099/FoxMindInstaller.exe",
+    "installer_sha256":  "3c312032c05a20287cadc98e108b375d76bc844695df2c074685de2bc30772ff",
+    "fallback_url":  "https://github.com/firefox97/FoxMind-releases/releases/download/v0.1.099/FoxMind.ex_",
+    "fallback_sha256":  "6f6cdc0ad03c0876ce8602d378f7a3f92a84010e7e4b1051674d91e58f6392c7"
 }
